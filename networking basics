@@ -1,0 +1,119 @@
+1. What is Networking?
+Definition: Networking is the process of connecting two or more devices
+(computers, phones, servers, etc.) so they can share information, resources
+(like files, printers), and services (like internet, email).
+
+Why: Without networking, devices would be isolated. Networking 
+allows communication locally (LAN) or globally (Internet).
+-----------------------------------------------------------------------------------------------------------
+2.Types of Networks
+
+1.LAN (Local Area Network) – Small area (home, office, school).
+2.WAN (Wide Area Network) – Large area (Internet is the biggest WAN).
+3.MAN (Metropolitan Area Network) – Covers a city (e.g., ISP networks).
+4.PAN (Personal Area Network) – Around a person (Bluetooth, Hotspot).
+5.WLAN – Wireless LAN (like Wi-Fi).
+-----------------------------------------------------------------------------------------------------------
+3.Network Topologies
+
+How devices are physically/logically arranged.
+1.Bus – All devices connected to one main cable (old style).
+2.Star – All devices connect to a central switch/hub (most common today).
+3.Ring – Devices connected in a circle (token passing).
+4.Mesh – Every device connects to every other (used in military, IoT).
+5.Hybrid – Combination (like Star + Ring).
+-----------------------------------------------------------------------------------------------------------
+4.Connecting Devices
+
+1.Hub – A simple device that forwards data to all devices (no intelligence).
+2.Switch – Smarter than hub, forwards data only to the correct device (uses MAC address).
+3.Router – Connects different networks (like your home network to the internet). Works with IP addresses.
+4.Access Point (AP) – Provides wireless connectivity (Wi-Fi).
+5.Gateway – Acts as a translator between different protocols/networks.
+6.Firewall – Security device to block/allow traffic.
+-----------------------------------------------------------------------------------------------------------
+5.Full form: Open Systems Interconnection Model.
+
+Definition: A conceptual model that defines how data travelsfrom one device to another through 7 layers.
+Layers:
+1.Physical – Cables, signals, hardware.
+2.Data Link – MAC addresses, switches, error detection.
+3.Network – IP addressing, routers.
+4.Transport – Reliable delivery (TCP, UDP).
+5.Session – Manages communication sessions.
+6.Presentation – Data format, encryption, compression.
+7.Application – End-user apps (HTTP, DNS, SMTP).
+
+Why introduced?
+To standardize communication between devices and vendors.
+Helps troubleshoot by breaking communication into layers.
+Acts as a reference model (theoretical, not used directly in real networks).
+-----------------------------------------------------------------------------------------------------------
+6.TCP/IP Model
+
+Definition: A practical model used in the Internet.
+Layers (4 layers only):
+Application – HTTP, FTP, DNS, etc.
+Transport – TCP, UDP.
+Internet – IP addressing, routing.
+Network Access (Link) – Ethernet, Wi-Fi, cables.
+
+Why introduced?
+Developed by the US Department of Defense (DARPA) for ARPANET.
+Needed a practical implementation for real-world networking.
+Focuses on how data actually moves across networks, unlike OSI which is more theoretical.
+-----------------------------------------------------------------------------------------------------------
+7.Difference between OSI and TCP/IP
+Aspect          |    	        OSI Model	                    |             TCP/IP Model
+                |                                               |
+Layers	        |7 layers	                                    |4 layers
+Approach	    |Theoretical/reference model	                |Practical/implementation model
+Origin	        |ISO standard	                                |DARPA/DoD (for Internet)
+Use Today	    |Conceptual, for learning & troubleshooting	    |Actually used in real networks
+Example	        |Good for teaching how data flows step by step  |Used in Internet communication
+-----------------------------------------------------------------------------------------------------------
+8.How to approach the Networking concepts for Cyber Security 
+🔽 Top-Down Approach (Application → Physical)
+
+👉 Think like a cyber attacker or security analyst starting from what the user sees.
+
+7.Application Layer
+What user interacts with (websites, email, DNS).
+Attacks: SQL Injection, XSS, DNS spoofing, phishing.
+Defenses: WAF, secure coding, DNSSEC, user training.
+
+6.Presentation Layer
+Deals with data formatting, encryption.
+Attacks: SSL stripping, weak cipher downgrade.
+Defenses: Strong TLS, up-to-date certificates.
+
+5.Session Layer
+Manages sessions between apps.
+Attacks: Session hijacking, replay.
+Defenses: Tokenization, MFA, secure cookies.
+
+4.Transport Layer
+Ensures delivery (TCP/UDP).
+Attacks: SYN flood, port scanning, session hijacking.
+Defenses: IDS/IPS, rate limiting, TLS.
+
+3.Network Layer
+IP addressing, routing.
+Attacks: IP spoofing, DDoS, routing table poisoning.
+Defenses: Firewalls, ACLs, VPNs.
+
+2.Data Link Layer
+Deals with MAC addresses, switches.
+Attacks: ARP spoofing, MAC flooding.
+Defenses: VLANs, port security, ARP inspection.
+
+1.Physical Layer
+Wires, signals, devices.
+Attacks: Wiretapping, jamming Wi-Fi, hardware implants.
+Defenses: Physical access control, shielding, CCTV.
+
+🔑 Why top-down?
+Easier for beginners.
+Start from visible attacks (web, DNS, TCP) → go deeper into hidden layers.
+Best for pentesters or blue teamers thinking like attackers.
+-----------------------------------------------------------------------------------------------------------
